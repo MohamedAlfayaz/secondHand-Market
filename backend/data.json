@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "product_title": "Wireless Bluetooth Headphones",
+    "brand": "Sony",
+    "price": 2999,
+    "description": "Noise-cancelling wireless headphones with long battery life.",
+    "images": [
+      "/uploads/products/headphones-1.jpg",
+      "/uploads/products/headphones-2.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "product_title": "Smart Watch",
+    "brand": "Samsung",
+    "price": 7499,
+    "description": "Fitness tracking smartwatch with heart rate and sleep monitoring.",
+    "images": [
+      "/uploads/products/smartwatch-1.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "product_title": "Gaming Mouse",
+    "brand": "Logitech",
+    "price": 1999,
+    "description": "High precision gaming mouse with customizable DPI settings.",
+    "images": [
+      "/uploads/products/mouse-1.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "product_title": "Mechanical Keyboard",
+    "brand": "Keychron",
+    "price": 6499,
+    "description": "Mechanical keyboard with RGB lighting and hot-swappable switches.",
+    "images": [
+      "/uploads/products/keyboard-1.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "product_title": "Wireless Earbuds",
+    "brand": "boAt",
+    "price": 2499,
+    "description": "True wireless earbuds with fast charging and deep bass.",
+    "images": [
+      "/uploads/products/earbuds-1.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "product_title": "External Hard Drive 1TB",
+    "brand": "Western Digital",
+    "price": 4299,
+    "description": "Portable 1TB external hard drive for backup and storage.",
+    "images": [
+      "/uploads/products/harddrive-1.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "product_title": "USB-C Power Bank",
+    "brand": "Mi",
+    "price": 2199,
+    "description": "10000mAh power bank with fast charging support.",
+    "images": [
+      "/uploads/products/powerbank-1.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "product_title": "Full HD Monitor",
+    "brand": "Dell",
+    "price": 12999,
+    "description": "24-inch Full HD monitor with slim bezel design.",
+    "images": [
+      "/uploads/products/monitor-1.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "product_title": "Laptop Backpack",
+    "brand": "American Tourister",
+    "price": 1899,
+    "description": "Water-resistant backpack suitable for 15.6-inch laptops.",
+    "images": [
+      "/uploads/products/backpack-1.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "product_title": "Bluetooth Speaker",
+    "brand": "JBL",
+    "price": 3999,
+    "description": "Portable Bluetooth speaker with powerful sound and deep bass.",
+    "images": [
+      "/uploads/products/speaker-1.jpg"
+    ]
+  }
+]
